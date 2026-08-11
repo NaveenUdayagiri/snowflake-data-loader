@@ -1,0 +1,20 @@
+# Environment & Secret credentials
+.env
+*.env
+
+# Dependencies & Build output
+node_modules/
+dist/
+build/
+temp_uploads/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
